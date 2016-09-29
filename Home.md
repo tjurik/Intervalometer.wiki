@@ -18,7 +18,18 @@ We're testing this project with an Uno and a Nikon 5100.
 * Adafruit Feather M0 (ARM Cortex-M0 (ARDUINO_SAMD_FEATHER_M0))
 * Uno (ATmega328)
 
-# Schematics
+# Building 
+I ordered [MC-DC2 Remote Shutter Release for Nikon]
+
+![](https://images-na.ssl-images-amazon.com/images/I/61CbGKU0XvL._SL1500_.jpg)
+
+(https://www.amazon.com/gp/product/B00MCA191K/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) and when I took it apart I figured out the following connections/wiring:
+White: Ground
+Yellow: Focus
+Red: Shutter
+This was confirmed on other sites
+
+## Schematics
 Make the following circuit for each camera pin connection (focus and shutter)  ([Stack Exchange electronics question](http://electronics.stackexchange.com/questions/118334/can-i-use-a-transistor-as-a-switch-to-close-a-pin-to-gnd))
 
 ![Camera connection schematic](http://i.stack.imgur.com/xX3wy.png)
@@ -46,12 +57,7 @@ http://electronics.stackexchange.com/questions/118334/can-i-use-a-transistor-as-
 
 
 
-Other Resources
+# Other Resources
 
 http://www.hdrlabs.com/occ/hardware.html
 
-I ordered [MC-DC2 Remote Shutter Release for Nikon](https://www.amazon.com/gp/product/B00MCA191K/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) and when I took it apart I figured out the following connections/wiring:
-White: GRound
-Yello: Focus
-Red: Shutter
-This was confirmed on other sites
