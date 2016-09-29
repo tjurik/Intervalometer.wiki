@@ -15,7 +15,7 @@ We're testing this project with an Uno and a Nikon 5100.
 - Allow exposures for specific time period in a day
 
 # Supported Boards/chips
-* Adafruit Feather M0 (ARDUINO_SAMD_FEATHER_M0)
+* Adafruit Feather M0 (ARM Cortex-M0 (ARDUINO_SAMD_FEATHER_M0))
 * Uno (ATmega328)
 
 # Schematics
