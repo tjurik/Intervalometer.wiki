@@ -23,7 +23,7 @@ I ordered [this MC-DC2 Remote Shutter Release for Nikon from Amazon](https://www
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61CbGKU0XvL._SL1500_.jpg)
 
-(https://www.amazon.com/gp/product/B00MCA191K/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) and when I took it apart I figured out the following connections/wiring:
+When I took it apart I figured out the following connections/wiring:
 White: Ground
 Yellow: Focus
 Red: Shutter
