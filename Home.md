@@ -67,3 +67,5 @@ https://scribblesandsnaps.com/2015/02/22/build-a-raspberry-pi-based-cable-shutte
 
 ![](https://scribblesandsnaps.files.wordpress.com/2015/02/transistor_switch_bb2.png?w=605&h=551)
 
+This one shows a circuit with an optocoupler
+http://www.martyncurrey.com/activating-the-shutter-release/
