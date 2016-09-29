@@ -13,6 +13,7 @@ We're testing this project with an Uno and a Nikon 5100.
 - Set number of exposures per interval
 - Turn on or off for each day of week
 - Allow exposures for specific time period in a day
+
 # Supported Boards/chips
 * Adafruit Feather M0 (ARDUINO_SAMD_FEATHER_M0)
 * Uno (ATmega328)
