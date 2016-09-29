@@ -19,9 +19,11 @@ We're testing this project with an Uno and a Nikon 5100.
 * Uno (ATmega328)
 
 # Schematics
-Use the following schematic for connecting to the camera pins ([Stack Exchange Electronics question])
+Make the following circuit for each camera pin connection (focus and shutter)  ([Stack Exchange electronics question](http://electronics.stackexchange.com/questions/118334/can-i-use-a-transistor-as-a-switch-to-close-a-pin-to-gnd))
 
 ![Camera connection schematic](http://i.stack.imgur.com/xX3wy.png)
+
+
 
 Note on using transistors vs optocouplers to protect camera and arduino:
 
