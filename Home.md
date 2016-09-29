@@ -19,6 +19,12 @@ We're testing this project with an Uno and a Nikon 5100.
 * Uno (ATmega328)
 
 # Schematics
+Use the following schematic for connecting to the camera pins ([Stack Exchange Electronics question])
+
+![Camera connection schematic](http://i.stack.imgur.com/xX3wy.png)
+
+Note on using transistors vs optocouplers to protect camera and arduino:
+
 Various sources on the internets suggest either an optocoupler or NPN transistors to control the circuit/connection of the shutter and focus pins.  
 
 The following indicate an NPN is sufficient:
@@ -27,9 +33,12 @@ http://www.instructables.com/id/Nikon-D90-MC-DC2-Remote-Shutter-Hack/?ALLSTEPS
 
 http://electronics.stackexchange.com/questions/118334/can-i-use-a-transistor-as-a-switch-to-close-a-pin-to-gnd
 
-
 ## Materials list
-
+- Supported Arduino
+- NPN transistor (2)
+- Resistors (4)
+- Real time clock (optional)
+- Wire/connector for camera pins
 
 
 
