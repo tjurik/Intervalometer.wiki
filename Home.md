@@ -61,3 +61,9 @@ http://electronics.stackexchange.com/questions/118334/can-i-use-a-transistor-as-
 
 http://www.hdrlabs.com/occ/hardware.html
 
+https://scribblesandsnaps.com/2015/02/22/build-a-raspberry-pi-based-cable-shutter-release-for-sony-cameras/
+
+![](https://scribblesandsnaps.files.wordpress.com/2015/02/transistor_switch_schematics.png?w=605)
+
+![](https://scribblesandsnaps.files.wordpress.com/2015/02/transistor_switch_bb2.png?w=605&h=551)
+
