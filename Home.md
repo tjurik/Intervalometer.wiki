@@ -23,7 +23,9 @@ Make the following circuit for each camera pin connection (focus and shutter)  (
 
 ![Camera connection schematic](http://i.stack.imgur.com/xX3wy.png)
 
+This one shows both pins with the resistors needed
 
+![](https://cdn.instructables.com/FHM/Y4T1/G2HE08F3/FHMY4T1G2HE08F3.MEDIUM.jpg)
 
 Note on using transistors vs optocouplers to protect camera and arduino:
 
