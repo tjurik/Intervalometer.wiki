@@ -19,7 +19,9 @@ We're testing this project with an Uno and a Nikon 5100.
 * Uno (ATmega328)
 
 # Building 
-I ordered [MC-DC2 Remote Shutter Release for Nikon]
+I ordered [MC-DC2 Remote Shutter Release for Nikon](https://www.amazon.com/gp/product/B00MCA191K/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) 
+ [MC-DC2 Remote Shutter Release for Nikon]
+https://www.amazon.com/gp/product/B00MCA191K/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61CbGKU0XvL._SL1500_.jpg)
 
