@@ -75,3 +75,9 @@ http://www.doc-diy.net/photo/remote_pinout/
 
 Optocoupler circuit
 http://www.martyncurrey.com/activating-the-shutter-release/
+
+RTC Code help
+http://playground.arduino.cc/Main/DS1302
+https://learn.adafruit.com/ds1307-real-time-clock-breakout-board-kit/understanding-the-code
+
+
