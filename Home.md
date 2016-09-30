@@ -72,3 +72,6 @@ http://www.martyncurrey.com/activating-the-shutter-release/
 
 Pin out
 http://www.doc-diy.net/photo/remote_pinout/
+
+Optocoupler circuit
+http://www.martyncurrey.com/activating-the-shutter-release/
