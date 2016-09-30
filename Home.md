@@ -68,16 +68,21 @@ https://scribblesandsnaps.com/2015/02/22/build-a-raspberry-pi-based-cable-shutte
 ![](https://scribblesandsnaps.files.wordpress.com/2015/02/transistor_switch_bb2.png?w=605&h=551)
 
 This one shows a circuit with an optocoupler
+
 http://www.martyncurrey.com/activating-the-shutter-release/
 
 Pin out
+
 http://www.doc-diy.net/photo/remote_pinout/
 
 Optocoupler circuit
+
 http://www.martyncurrey.com/activating-the-shutter-release/
 
 RTC Code help
+
 http://playground.arduino.cc/Main/DS1302
+
 https://learn.adafruit.com/ds1307-real-time-clock-breakout-board-kit/understanding-the-code
 
 
