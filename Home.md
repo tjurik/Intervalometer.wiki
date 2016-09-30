@@ -69,3 +69,6 @@ https://scribblesandsnaps.com/2015/02/22/build-a-raspberry-pi-based-cable-shutte
 
 This one shows a circuit with an optocoupler
 http://www.martyncurrey.com/activating-the-shutter-release/
+
+Pin out
+http://www.doc-diy.net/photo/remote_pinout/
